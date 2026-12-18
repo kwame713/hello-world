@@ -1,0 +1,19 @@
+{
+  "_captured_at": "2026-12-18T02:30:06.700057Z",
+  "_captured_run_id": "r_1ce1cddae84843f0bfcfb4d5b8bd27f2",
+  "status": "ok",
+  "exit_code": 0,
+  "log_contains": [
+    "NOTE: There were 2 observations read from the data set ROANSA.DATA_ALL.",
+    "NOTE: The data set WORK.METER_DATA has 2 observations and 7 variables.",
+    "NOTE: PROCEDURE CONTENTS used"
+  ],
+  "log_does_not_contain": [
+    "ERROR:",
+    "[JENNER-ERROR"
+  ],
+  "diagnostics": {
+    "parse_warnings": [],
+    "runtime_warnings": []
+  }
+}

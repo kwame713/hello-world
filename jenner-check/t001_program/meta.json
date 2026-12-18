@@ -1,0 +1,7 @@
+{
+  "bundle": "t001_program",
+  "source_file": "Program.sas",
+  "source_blob_sha": "6d4d71cdf5cf11b539bd207994a0e87841a34d02",
+  "source_commit": "ce331247450afff01a5542a444347fc62d2179b2",
+  "notes": "PROC CONTENTS over the roansa library plus the WORK.BASEBALL copy of sashelp.baseball; roansa is a small stand-in library created in autoexec.sas; script.sas is byte-identical to upstream."
+}

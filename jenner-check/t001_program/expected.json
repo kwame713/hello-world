@@ -1,0 +1,19 @@
+{
+  "_captured_at": "2026-12-18T02:30:06.699102Z",
+  "_captured_run_id": "r_9295e38a20e04cb7be008008da96f650",
+  "status": "ok",
+  "exit_code": 0,
+  "log_contains": [
+    "NOTE: PROCEDURE CONTENTS used",
+    "NOTE: The data set WORK.BASEBALL has 68 observations and 24 variables.",
+    "NOTE: There were 68 observations read from the data set SASHELP.BASEBALL."
+  ],
+  "log_does_not_contain": [
+    "ERROR:",
+    "[JENNER-ERROR"
+  ],
+  "diagnostics": {
+    "parse_warnings": [],
+    "runtime_warnings": []
+  }
+}

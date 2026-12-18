@@ -1,0 +1,7 @@
+{
+  "bundle": "t002_meter_data",
+  "source_file": "meter_data.sas",
+  "source_blob_sha": "bed8f66ace9c7807e1617eba9e8705dc6a2bcb50",
+  "source_commit": "ce331247450afff01a5542a444347fc62d2179b2",
+  "notes": "Copies roansa.data_all to WORK.METER_DATA then PROC CONTENTS; roansa.data_all is a 2-row stand-in (a few of the columns of asset.csv) created in autoexec.sas; script.sas is byte-identical to upstream."
+}
