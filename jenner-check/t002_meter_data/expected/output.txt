@@ -1,0 +1,40 @@
+                                                   The Jenner System               02:29 Friday, December 18, 2026     1
+
+                                                 The CONTENTS Procedure
+
+                          Data Set Name        WORK.METER_DATA        Observations          2
+                          Member Type          DATA                   Variables             7
+                          Engine               PARQUET                Indexes               0
+                          Created              12/18/2026 02:29:58    Observation Length    72
+                          Last Modified        12/18/2026 02:29:58    Deleted Observations  0
+                          Protection                                  Compressed            NO
+                          Data Set Type                               Sorted                NO
+                          Label
+                          Encoding             utf-8  Unicode (UTF-8)
+
+
+                                            Engine/Host Dependent Information
+
+Data Set Page Size  8192
+Max Obs per Page    113
+Filename            /tmp/work/r_1ce1cddae84843f0bfcfb4d5b8bd27f2/work/db22f10b-6793-46c0-835b-0ad24930524a/meter_data.pa
+                    rquet
+Release Created     1.5.144
+Host Created        LINUX
+Inode Number        16548025
+Access Permission   rw-r--r--
+File Size (bytes)   5249
+
+
+                                      Alphabetic List of Variables and Attributes
+
+                                        #    Variable                Type    Len
+
+                                        5    Engine_RPM              Num       8
+                                        6    fleetid                 Char     13
+                                        2    Maintenance_flag        Num       8
+                                        3    record_id               Num       8
+                                        7    truckid                 Char     13
+                                        1    Unique_ID               Num       8
+                                        4    Vehicle_speed_sensor    Num       8
+

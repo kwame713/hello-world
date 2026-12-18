@@ -1,0 +1,43 @@
+1          /* cap input rows for the captured run */
+2          options obs=100;
+NOTE: Option OBS changed to 100.
+3          /* stand-in for the author's roansa library: a library holding one small table */
+4          libname roansa "%sysfunc(pathname(work))";
+NOTE: Libref ROANSA refers to the same physical library as WORK.
+NOTE: Libref ROANSA was successfully assigned as follows:
+      Engine:        PARQUET
+      Physical Name: /tmp/work/r_9295e38a20e04cb7be008008da96f650/work/72786120-20f0-4bda-9599-c80918650ec4
+5          data roansa.data_all;
+6          	input Unique_ID Maintenance_flag record_id Vehicle_speed_sensor Engine_RPM fleetid :$13. truckid :$13.;
+7          	datalines;
+10         ;
+11         run;
+
+NOTE: The data set ROANSA.DATA_ALL has 2 observations and 7 variables.
+NOTE: DATA statement used (Total process time):
+      real time           0.00 seconds
+      cpu time            0.00 seconds
+      
+
+12
+13         /* Sample program */
+14         proc contents data=roansa._all_ nodetails;
+15         run;
+NOTE: PROCEDURE CONTENTS used (Total process time):
+      real time           0.00 seconds
+      cpu time            0.00 seconds
+      
+
+16
+17         /* Create new data in temp */
+18         data work.baseball;
+19         	set sashelp.baseball;
+20         run;
+
+NOTE: There were 68 observations read from the data set SASHELP.BASEBALL.
+NOTE: The data set WORK.BASEBALL has 68 observations and 24 variables.
+NOTE: DATA statement used (Total process time):
+      real time           0.01 seconds
+      cpu time            0.01 seconds
+      
+

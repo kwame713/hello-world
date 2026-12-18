@@ -1,0 +1,57 @@
+                                                   The Jenner System               02:29 Friday, December 18, 2026     1
+
+                                                 The CONTENTS Procedure
+
+                                                       Directory
+
+         Libref         ROANSA
+         Engine         PARQUET
+         Physical Name  /tmp/work/r_9295e38a20e04cb7be008008da96f650/work/72786120-20f0-4bda-9599-c80918650ec4
+         Filename       /tmp/work/r_9295e38a20e04cb7be008008da96f650/work/72786120-20f0-4bda-9599-c80918650ec4
+
+
+                                               Member
+                                  #  Name      Type    File Size  Last Modified
+
+                                  1  DATA_ALL  DATA          6KB  12/18/2026 02:29:57
+
+                                                   The Jenner System               02:29 Friday, December 18, 2026     2
+
+                                                 The CONTENTS Procedure
+
+                          Data Set Name        ROANSA.DATA_ALL        Observations          2
+                          Member Type          DATA                   Variables             7
+                          Engine               PARQUET                Indexes               0
+                          Created              12/18/2026 02:29:57    Observation Length    72
+                          Last Modified        12/18/2026 02:29:57    Deleted Observations  0
+                          Protection                                  Compressed            NO
+                          Data Set Type                               Sorted                NO
+                          Label
+                          Encoding             utf-8  Unicode (UTF-8)
+
+
+                                            Engine/Host Dependent Information
+
+Data Set Page Size  8192
+Max Obs per Page    113
+Filename            /tmp/work/r_9295e38a20e04cb7be008008da96f650/work/72786120-20f0-4bda-9599-c80918650ec4/data_all.parq
+                    uet
+Release Created     1.5.144
+Host Created        LINUX
+Inode Number        16548022
+Access Permission   rw-r--r--
+File Size (bytes)   5249
+
+
+                                      Alphabetic List of Variables and Attributes
+
+                                        #    Variable                Type    Len
+
+                                        5    Engine_RPM              Num       8
+                                        6    fleetid                 Char     13
+                                        2    Maintenance_flag        Num       8
+                                        3    record_id               Num       8
+                                        7    truckid                 Char     13
+                                        1    Unique_ID               Num       8
+                                        4    Vehicle_speed_sensor    Num       8
+
